@@ -47,7 +47,7 @@
         #about h2, #education h2, #projects h2, #skills h2, #contact h2,
         .education-block h3, .portfolio-card-body h3 { color: var(--text); }
         #about p, .education-block span, .education-block h4, .education-block p,
-        .portfolio-card-body p { color: var(--muted); }
+        .portfolio-card-body p, .copyright p { color: var(--muted); }
         .education-block, .portfolio-card, #skills li {
             background: var(--surface);
             border: 1px solid var(--border);
@@ -250,12 +250,17 @@
     <footer>
         <div class="container">
             <div class="row">
-                <div class="col-sm-6 top">
+                <div class="col-sm-5 copyright">
+                    <p>
+                        &copy; <span id="current-year">2026</span> David W Vrba
+                    </p>
+                </div>
+                <div class="col-sm-2 top">
                     <span id="to-top">
                         <i class="fa fa-chevron-up" aria-hidden="true"></i>
                     </span>
                 </div>
-                <div class="col-sm-6 social">
+                <div class="col-sm-5 social">
                     <ul>
                         <li>
                             <a href="https://github.com/DavidWVrba" aria-label="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a>
