@@ -12,6 +12,16 @@
     <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/styles.css" rel="stylesheet">
+    <style>
+        .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 24px; }
+        .portfolio-card { overflow: hidden; background: #fff; border-radius: 8px; text-align: left; }
+        .portfolio-card img { display: block; width: 100%; height: auto; }
+        .portfolio-card-body { padding: 20px; }
+        .portfolio-card-body h3 { margin: 0 0 10px; color: #263348; }
+        .portfolio-card-body p { margin: 0 0 12px; color: #39485e; }
+        .portfolio-card-body .portfolio-stack { font-size: .9em; }
+        .portfolio-card-body a { color: #185b85; text-decoration: underline; }
+    </style>
 </head>
 
 <body>
@@ -145,44 +155,40 @@
     </div>
     <!-- End #education -->
 
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Projects</h2>
+    <section id="projects" class="background-alt" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="heading">Projects</h2>
         <div class="container">
-            <div class="row">
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
+            <div class="portfolio-grid">
+                <article class="portfolio-card shadow-large">
+                    <img src="https://raw.githubusercontent.com/DavidWVrba/PagerLite/main/assets/readme-banner.jpg" alt="" loading="lazy" width="1440" height="480">
+                    <div class="portfolio-card-body">
+                        <h3>PagerLite</h3>
+                        <p>Incident reporting dashboard that uses Amazon Bedrock to summarize reports and suggest a priority for supervisor review.</p>
+                        <p class="portfolio-stack">Python · Flask · Amazon Bedrock</p>
+                        <a href="https://github.com/DavidWVrba/PagerLite">View PagerLite on GitHub</a>
                     </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Project Name Here</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur in iaculis ex. Etiam volutpat laoreet urna. Morbi ut tortor nec nulla commodo malesuada sit amet vel lacus. Fusce eget efficitur libero. Morbi dapibus porta quam laoreet placerat.
-                        </p>
-                        <a href="#">View Project</a>
+                </article>
+                <article class="portfolio-card shadow-large">
+                    <img src="https://raw.githubusercontent.com/DavidWVrba/Field-Manual/main/assets/readme-banner.jpg" alt="" loading="lazy" width="1440" height="480">
+                    <div class="portfolio-card-body">
+                        <h3>Field Manual</h3>
+                        <p>Search fictional patrol manuals, find the relevant passage, and get an optional AI answer with source excerpts.</p>
+                        <p class="portfolio-stack">Python · Amazon S3 · Amazon Bedrock</p>
+                        <a href="https://github.com/DavidWVrba/Field-Manual">View Field Manual on GitHub</a>
                     </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
+                </article>
+                <article class="portfolio-card shadow-large">
+                    <img src="https://raw.githubusercontent.com/DavidWVrba/Sentinel/main/assets/readme-banner.jpg" alt="" loading="lazy" width="1440" height="480">
+                    <div class="portfolio-card-body">
+                        <h3>Sentinel</h3>
+                        <p>Analyze saved packet captures and review the timestamps and destination ports behind flagged TCP connection bursts.</p>
+                        <p class="portfolio-stack">Python · Flask · dpkt · Amazon Bedrock</p>
+                        <a href="https://github.com/DavidWVrba/Sentinel">View Sentinel on GitHub</a>
                     </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Project Name Here</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur in iaculis ex. Etiam volutpat laoreet urna. Morbi ut tortor nec nulla commodo malesuada sit amet vel lacus. Fusce eget efficitur libero. Morbi dapibus porta quam laoreet placerat.
-                        </p>
-                        <a href="#">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
+                </article>
             </div>
         </div>
-    </div>
+    </section>
     <!-- End #projects -->
 
     <div id="skills">
