@@ -23,10 +23,13 @@
         .portfolio-card-body a { color: #185b85; text-decoration: underline; }
     </style>
     <style>
-        #lead { background: #080705 url('./images/portfolio-hero.jpg?v=dv-eagle') right center / cover no-repeat; }
-        #lead-overlay { background: linear-gradient(90deg, rgba(0, 0, 0, .62), rgba(0, 0, 0, .13)); }
+        #lead { background: #080705 url('./images/portfolio-hero.jpg?v=dv-eagle') center center / 100% auto no-repeat; }
+        #lead-overlay { background: linear-gradient(180deg, transparent 25%, rgba(0, 0, 0, .2) 50%, transparent 75%); }
         #lead-content h2 { color: #f1cb75; }
-        @media (max-width: 767px) { #lead-overlay { background: rgba(0, 0, 0, .58); } }
+        @media (max-width: 767px) {
+            #lead { background-position: center bottom 34px; }
+            #lead-overlay { background: transparent; }
+        }
     </style>
 </head>
 
