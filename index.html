@@ -31,6 +31,40 @@
             #lead-overlay { background: transparent; }
         }
     </style>
+    <style>
+        :root {
+            color-scheme: dark;
+            --page: #101010;
+            --surface: #181715;
+            --border: #3d3527;
+            --text: #f4eee3;
+            --muted: #c8c1b4;
+            --gold: #f1cb75;
+        }
+        body, footer { background: var(--page); color: var(--text); }
+        .background-alt, #contact { background: var(--surface); }
+        #about, #education, #projects, #contact { border-color: var(--border); }
+        #contact { border-top: 1px solid var(--border); }
+        #about h2, #education h2, #projects h2, #skills h2, #contact h2,
+        .education-block h3, .portfolio-card-body h3 { color: var(--text); }
+        #about p, .education-block span, .education-block h4, .education-block p,
+        .portfolio-card-body p, .copyright p { color: var(--muted); }
+        .education-block, .portfolio-card, #skills li {
+            background: var(--surface);
+            border: 1px solid var(--border);
+        }
+        #projects .portfolio-card { background: var(--page); }
+        .heading::after { background: var(--gold); }
+        #skills li, .portfolio-card-body a, .social a, header a, header a:focus,
+        #mobile-menu-open, #mobile-menu-close, .top i { color: var(--gold); }
+        header ul, #mobile-menu-open, #mobile-menu-close { background: var(--surface); }
+        header a:hover, header a:focus-visible { color: var(--gold); background: #31281b; }
+        .social a:hover { color: var(--text); }
+        .btn-rounded-white { color: var(--gold); border-color: var(--gold); }
+        .btn-rounded-white:hover, .btn-rounded-white:focus { color: #171205; background: var(--gold); }
+        #lead-down span, .top span { border-color: var(--gold); }
+        a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    </style>
 </head>
 
 <body>
