@@ -47,7 +47,7 @@
         #about h2, #education h2, #projects h2, #skills h2, #contact h2,
         .education-block h3, .portfolio-card-body h3 { color: var(--text); }
         #about p, .education-block span, .education-block h4, .education-block p,
-        .portfolio-card-body p, .copyright p { color: var(--muted); }
+        .portfolio-card-body p { color: var(--muted); }
         .education-block, .portfolio-card, #skills li {
             background: var(--surface);
             border: 1px solid var(--border);
@@ -65,11 +65,14 @@
         a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
     </style>
     <style>
-        .eagle-call {
+        .eagle-controls {
             position: absolute;
             z-index: 5;
             top: max(12px, calc(50% - 17vw));
             right: 3%;
+            text-align: right;
+        }
+        .eagle-call {
             border: 1px solid currentColor;
             border-radius: 999px;
             padding: 8px 12px;
@@ -82,10 +85,12 @@
             background: #f1cb75;
             outline-offset: 3px;
         }
-        .audio-credit { margin: 0; text-align: center; font-size: .8em; color: var(--muted); }
+        .eagle-credit { display: inline-block; margin-left: 4px; vertical-align: middle; }
+        .eagle-credit summary { color: var(--gold); cursor: pointer; padding: 6px; }
+        .audio-credit { position: absolute; right: 0; width: 190px; padding: 8px; margin: 4px 0 0; text-align: left; font-size: .8em; color: var(--muted); background: var(--surface); border: 1px solid var(--border); border-radius: 6px; }
         .audio-credit a { color: var(--gold); text-decoration: underline; }
         @media (max-width: 767px) {
-            .eagle-call { top: auto; bottom: calc(34px + 29vw); right: 3%; }
+            .eagle-controls { top: auto; bottom: calc(34px + 29vw); right: 3%; }
         }
     </style>
 </head>
@@ -128,9 +133,15 @@
         <!-- End #lead-content -->
 
         <div id="lead-overlay"></div>
-        <button class="eagle-call" id="play-eagle" type="button" aria-label="Play golden eagle call">
-            <i class="fa fa-volume-up" aria-hidden="true"></i>
-        </button>
+        <div class="eagle-controls">
+            <button class="eagle-call" id="play-eagle" type="button" aria-label="Play golden eagle call">
+                <i class="fa fa-volume-up" aria-hidden="true"></i>
+            </button>
+            <details class="eagle-credit">
+                <summary aria-label="Eagle audio credit">ⓘ</summary>
+                <p class="audio-credit"><a href="https://commons.wikimedia.org/wiki/File:Golden_eagle.ogg">Golden eagle recording by Bubulcus</a>, trimmed and quieted, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+            </details>
+        </div>
         <audio id="eagle-audio" src="./audio/golden-eagle.mp3" preload="none"></audio>
 
         <div id="lead-down">
@@ -239,17 +250,12 @@
     <footer>
         <div class="container">
             <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>
-                        &copy; <span id="current-year">2026</span> David W Vrba
-                    </p>
-                </div>
-                <div class="col-sm-2 top">
+                <div class="col-sm-6 top">
                     <span id="to-top">
                         <i class="fa fa-chevron-up" aria-hidden="true"></i>
                     </span>
                 </div>
-                <div class="col-sm-5 social">
+                <div class="col-sm-6 social">
                     <ul>
                         <li>
                             <a href="https://github.com/DavidWVrba" aria-label="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a>
@@ -261,8 +267,7 @@
                 </div>
             </div>
         </div>
-        <p class="audio-credit"><a href="https://commons.wikimedia.org/wiki/File:Golden_eagle.ogg">Golden eagle recording by Bubulcus</a>, trimmed and quieted, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
-    </footer>
+            </footer>
     <!-- End footer -->
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
